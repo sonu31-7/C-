@@ -35,11 +35,38 @@
 // }
 
 //cONSOLE i/o
-Console.Write("Enter your name: ");
-string?name = Console.ReadLine();
+// Console.Write("Enter your name: ");
+// string?name = Console.ReadLine();
 
-Console.Write("Enter your birthyear: ");
+// Console.Write("Enter your birthyear: ");
+// int.TryParse(Console.ReadLine(), out int birthYear);
+
+// //String interpolation
+// Console.WriteLine($"Hi {name}, you are roughly {2026-birthYear} years old");
+
+var attempt = 3;
+start:
+Console.WriteLine("Ente you name: ");
+string? name = Console.ReadLine();
+if(string.IsNullOrEmpty(name))
+{
+    attempt--;
+    if(attempt == 0)
+    {
+        goto attemptCompleted;
+    }
+    else{
+        Console.WriteLine($"You have {attempt} attempt remain.");
+    }
+    goto start;
+}
+
+year:
+Console.Write("Enter your birthyear(yyyy): ");
 int.TryParse(Console.ReadLine(), out int birthYear);
 
-//String interpolation
-Console.WriteLine($"Hi {name}, you are roughly {2026-birthYear} years old");
+//Interpolation
+Console.WriteLine($"Hey {name}, you are roughly {DateTime.Now.Year - birthYear} year");
+
+attemptCompleted:
+Console.WriteLine($"Your all attempts are over . please try again");

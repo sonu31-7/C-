@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Consoleappnew")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+203500934faa382c3ce8d8b73a0aad5a7cce8068")]
 [assembly: System.Reflection.AssemblyProductAttribute("Consoleappnew")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Consoleappnew")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

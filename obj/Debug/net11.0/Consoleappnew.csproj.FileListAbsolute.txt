@@ -1,0 +1,17 @@
+D:\Consoleappnew\bin\Debug\net11.0\Consoleappnew.exe
+D:\Consoleappnew\bin\Debug\net11.0\Consoleappnew.deps.json
+D:\Consoleappnew\bin\Debug\net11.0\Consoleappnew.runtimeconfig.json
+D:\Consoleappnew\bin\Debug\net11.0\Consoleappnew.runtimeconfig.dev.json
+D:\Consoleappnew\bin\Debug\net11.0\Consoleappnew.dll
+D:\Consoleappnew\bin\Debug\net11.0\Consoleappnew.pdb
+D:\Consoleappnew\obj\Debug\net11.0\Consoleappnew.GeneratedMSBuildEditorConfig.editorconfig
+D:\Consoleappnew\obj\Debug\net11.0\Consoleappnew.AssemblyInfoInputs.cache
+D:\Consoleappnew\obj\Debug\net11.0\Consoleappnew.AssemblyInfo.cs
+D:\Consoleappnew\obj\Debug\net11.0\Consoleappnew.csproj.CoreCompileInputs.cache
+D:\Consoleappnew\obj\Debug\net11.0\Consoleappnew.dll
+D:\Consoleappnew\obj\Debug\net11.0\refint\Consoleappnew.dll
+D:\Consoleappnew\obj\Debug\net11.0\Consoleappnew.pdb
+D:\Consoleappnew\obj\Debug\net11.0\Consoleappnew.genruntimeconfig.cache
+D:\Consoleappnew\obj\Debug\net11.0\ref\Consoleappnew.dll
+D:\Consoleappnew\obj\Debug\net11.0\Consolea.BD1C6873.Up2Date
+D:\Consoleappnew\obj\Debug\net11.0\Consoleappnew.sourcelink.json

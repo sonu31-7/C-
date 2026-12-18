@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v11.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v11.0": {
+      "Consoleappnew/1.0.0": {
+        "runtime": {
+          "Consoleappnew.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Consoleappnew/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
